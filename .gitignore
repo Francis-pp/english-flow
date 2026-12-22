@@ -1,0 +1,16 @@
+# Personal state & generated learning logs (do not commit)
+data/deck.json
+data/deck.json.tmp
+data/profile.json
+data/daily_notes/*.md
+data/daily_notes/*.mp3
+
+# Keep static seed bank & folder placeholder
+!data/seed_chunks.json
+!data/daily_notes/.gitkeep
+
+# Temp & OS/Python artifacts
+*.tmp
+.DS_Store
+__pycache__/
+*.py[cod]

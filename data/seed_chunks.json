@@ -1,0 +1,302 @@
+[
+  {
+    "term": "play it cool",
+    "meaning": "装作若无其事、稳住别太上头（暗戳戳克制兴奋感）",
+    "category": "暧昧试探",
+    "level": "A2-B1"
+  },
+  {
+    "term": "fall for someone",
+    "meaning": "不知不觉栽进去、对某人动了真心（往往有点猝不及防）",
+    "category": "暧昧试探",
+    "level": "A2-B1"
+  },
+  {
+    "term": "mixed signals",
+    "meaning": "忽冷忽热、让人摸不透意思（言行自相矛盾的暧昧信号）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "read too much into it",
+    "meaning": "想太多、过度解读（劝自己或对方别自我加戏）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "lead someone on",
+    "meaning": "吊着人家胃口、给错觉（没打算认真却一直暧昧回应）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "shoot your shot",
+    "meaning": "主动出击、大胆试一把（怕错过不如直接冲）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "make a move",
+    "meaning": "率先破冰、主动推进关系（从眼神拉扯升级到实际行动）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "have a thing for someone",
+    "meaning": "对某人悄悄上头、特别吃这一款（轻描淡写承认喜欢）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "play hard to get",
+    "meaning": "欲擒故纵、故意端着保持距离感（带点调侃的拉扯）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "catch feelings",
+    "meaning": "不小心动心了（本想轻松相处，结果“坏事了”陷进去了）",
+    "category": "暧昧试探",
+    "level": "B1-B2"
+  },
+  {
+    "term": "string someone along",
+    "meaning": "长期拖着不给准话、当备胎耗着（比单纯暧昧更具消耗感）",
+    "category": "暧昧试探",
+    "level": "B2-C1"
+  },
+  {
+    "term": "slow burn",
+    "meaning": "慢热型升温、后劲超足的情感拉扯（前期克制后期上头）",
+    "category": "暧昧试探",
+    "level": "B2-C1"
+  },
+  {
+    "term": "keep someone guessing",
+    "meaning": "故意留悬念、让人猜不透心思（自带若即若离的掌控感）",
+    "category": "暧昧试探",
+    "level": "B2-C1"
+  },
+  {
+    "term": "let it go",
+    "meaning": "算了、翻篇吧（别再揪着小事跟自己过不去）",
+    "category": "情绪拉扯",
+    "level": "A2-B1"
+  },
+  {
+    "term": "open up",
+    "meaning": "敞开心扉、掏心窝子说话（卸下防备聊真实感受）",
+    "category": "情绪拉扯",
+    "level": "A2-B1"
+  },
+  {
+    "term": "set boundaries",
+    "meaning": "立好边界、划清底线（成年人关系里保护自己的高频说法）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "take it personally",
+    "meaning": "往心里去、觉得是在针对自己（常用来安抚对方别太敏感）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "clear the air",
+    "meaning": "把话说开、消除隔阂（尴尬攒够了干脆摊牌聊清）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "bottle it up",
+    "meaning": "把情绪全憋在心里（闷到最后早晚会炸的那种强忍）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "walk on eggshells",
+    "meaning": "小心翼翼、如履薄冰（生怕说错半句话对方就原地爆炸）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "brush it off",
+    "meaning": "装作不在意、一笑带过（嘴上云淡风轻，心里未必没波澜）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "talk it through",
+    "meaning": "把心结一层层聊透（不是吵输赢，而是认真对齐感受）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "sleep on it",
+    "meaning": "冷静一晚明天再说（别在情绪上头时硬做决定）",
+    "category": "情绪拉扯",
+    "level": "B1-B2"
+  },
+  {
+    "term": "strike a nerve",
+    "meaning": "戳到痛处、踩中敏感点（本来随口一说，对方突然破防）",
+    "category": "情绪拉扯",
+    "level": "B2-C1"
+  },
+  {
+    "term": "let it fester",
+    "meaning": "任由心结暗自发酵恶化（当时没解决，越闷越变质）",
+    "category": "情绪拉扯",
+    "level": "B2-C1"
+  },
+  {
+    "term": "hold it over someone's head",
+    "meaning": "攥着旧账一直压人（嘴上说翻篇，其实留着当把柄）",
+    "category": "情绪拉扯",
+    "level": "B2-C1"
+  },
+  {
+    "term": "catch up",
+    "meaning": "叙叙旧、同步彼此近况（老友碰面最自然的开场理由）",
+    "category": "日常社交",
+    "level": "A2-B1"
+  },
+  {
+    "term": "hang out",
+    "meaning": "随便聚聚、一块放松待着（不带正式目的的松弛社交）",
+    "category": "日常社交",
+    "level": "A2-B1"
+  },
+  {
+    "term": "count me in",
+    "meaning": "算我一个、这局我跟了（爽快接下邀约的热络表达）",
+    "category": "日常社交",
+    "level": "A2-B1"
+  },
+  {
+    "term": "read the room",
+    "meaning": "看懂场面气氛、察言观色（多用于吐槽某人没眼力见）",
+    "category": "日常社交",
+    "level": "B1-B2"
+  },
+  {
+    "term": "hit it off",
+    "meaning": "一见如故、聊得超投机（初见就能无缝接梗的熟人频道）",
+    "category": "日常社交",
+    "level": "B1-B2"
+  },
+  {
+    "term": "play it by ear",
+    "meaning": "看情况随机应变、到时候再说（懒得把计划卡太死）",
+    "category": "日常社交",
+    "level": "B1-B2"
+  },
+  {
+    "term": "bail on someone",
+    "meaning": "临时放鸽子、临阵爽约（比单纯取消更有把人晾着的感觉）",
+    "category": "日常社交",
+    "level": "B1-B2"
+  },
+  {
+    "term": "be on the same page",
+    "meaning": "达成共识、频道一致（确认双方想的是同一件事）",
+    "category": "日常社交",
+    "level": "B1-B2"
+  },
+  {
+    "term": "call it a night",
+    "meaning": "今晚就到这吧、散场回家（结束聚会或聊天的体面收尾）",
+    "category": "日常社交",
+    "level": "B1-B2"
+  },
+  {
+    "term": "put someone on the spot",
+    "meaning": "当场逼人表态、把人架火上烤（让人骑虎难下不好接话）",
+    "category": "日常社交",
+    "level": "B2-C1"
+  },
+  {
+    "term": "take a rain check",
+    "meaning": "委婉改期、“这次真去不了下次补”（保住面子的拒约话术）",
+    "category": "日常社交",
+    "level": "B2-C1"
+  },
+  {
+    "term": "outstay your welcome",
+    "meaning": "待太久惹人嫌、不懂见好就收（英美社交里的隐形雷区）",
+    "category": "日常社交",
+    "level": "B2-C1"
+  },
+  {
+    "term": "tell me about it",
+    "meaning": "可不是嘛、我太懂这有多离谱（共鸣式吐槽，不是真要解释）",
+    "category": "犀利吐槽",
+    "level": "A2-B1"
+  },
+  {
+    "term": "give me a break",
+    "meaning": "拜托别扯了、省省吧（听到离谱借口时的白眼式吐槽）",
+    "category": "犀利吐槽",
+    "level": "A2-B1"
+  },
+  {
+    "term": "big deal",
+    "meaning": "有什么了不起、多大点事（反讽拉满，专治小题大做）",
+    "category": "犀利吐槽",
+    "level": "A2-B1"
+  },
+  {
+    "term": "mess with someone",
+    "meaning": "故意逗人玩、拿某人开涮（开玩笑没轻没重或单纯嘴欠）",
+    "category": "犀利吐槽",
+    "level": "B1-B2"
+  },
+  {
+    "term": "call someone out",
+    "meaning": "当面拆穿、直接点名挑明（不留情面把问题摆上台面）",
+    "category": "犀利吐槽",
+    "level": "B1-B2"
+  },
+  {
+    "term": "full of it",
+    "meaning": "满嘴跑火车、纯属瞎扯（礼貌又带刺地吐槽对方在忽悠）",
+    "category": "犀利吐槽",
+    "level": "B1-B2"
+  },
+  {
+    "term": "sugarcoat it",
+    "meaning": "给实话裹糖衣、委婉粉饰（常用来要求别人别绕弯子直说）",
+    "category": "犀利吐槽",
+    "level": "B1-B2"
+  },
+  {
+    "term": "rub it in",
+    "meaning": "伤口上撒盐、赢了还非得扎心（带点半真半假控诉炫耀）",
+    "category": "犀利吐槽",
+    "level": "B1-B2"
+  },
+  {
+    "term": "lose the plot",
+    "meaning": "彻底跑偏、整个人魔怔了（英美超爱用的荒诞感吐槽）",
+    "category": "犀利吐槽",
+    "level": "B1-B2"
+  },
+  {
+    "term": "call someone's bluff",
+    "meaning": "揭穿虚张声势、赌你不敢来真的（硬刚空头威胁的爽感动作）",
+    "category": "犀利吐槽",
+    "level": "B2-C1"
+  },
+  {
+    "term": "hit below the belt",
+    "meaning": "专挑软肋下手、说话太损不讲武德（明显越线的恶意攻击）",
+    "category": "犀利吐槽",
+    "level": "B2-C1"
+  },
+  {
+    "term": "move the goalposts",
+    "meaning": "临时改规则、不断抬高门槛（职场与争论里专治耍赖）",
+    "category": "犀利吐槽",
+    "level": "B2-C1"
+  }
+]
